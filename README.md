@@ -1,4 +1,4 @@
-# EduMind AI — Backend (Track D: Personalized Tutoring & Adaptive Learning)
+# EduMind AI
 
 FastAPI + OpenAI + ChromaDB + SQLite. **Prototype for a controlled demo: there is no authentication.**
 The `X-User-Id` header only partitions data between demo users and is NOT a security boundary.
