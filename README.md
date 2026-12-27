@@ -150,6 +150,11 @@ Start the Flask application:
 ```powershell
 python app.py
 ```
+## Project Demo
+
+Click below to watch the project demonstration.
+
+[Watch Project Demo]("C:\Users\shiva\Videos\EduMind-AI.mp4")
 
 Open the frontend in your browser:
 
