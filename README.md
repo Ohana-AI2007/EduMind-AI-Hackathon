@@ -154,7 +154,7 @@ python app.py
 
 Click below to watch the project demonstration.
 
-[Watch Project Demo]("C:\Users\shiva\Videos\EduMind-AI.mp4")
+[Watch Project Demo](https://youtu.be/TwQ3c06hydQ?si=PD1cXJE_UFp8qdS0)
 
 Open the frontend in your browser:
 
